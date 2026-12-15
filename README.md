@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.alpenpass&referrer=utm_source%3Dgithub-readme%26utm_medium%3Dreadme%26utm_campaign%3Dalpen-pass-2026-11"><b>Google Play</b></a> ·
+  <a href="https://apps.apple.com/app/id6847225519"><b>App Store</b></a> ·
   <a href="https://alpenpass.zanoski.com"><b>alpenpass.zanoski.com</b></a> ·
   <a href="https://zanoshky.github.io/alpen-pass-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/alpen-pass-app/issues/new/choose"><b>Report a mistake</b></a>
@@ -19,7 +20,7 @@ This repo is the public home for Alpen Pass users. It has the user guide. It has
 
 ## Quick start
 
-1. Install Alpen Pass from Google Play. The app works on Android 10 or newer.
+1. Install Alpen Pass from Google Play (Android 10 or newer) or from the [App Store](https://apps.apple.com/app/id6847225519) (iPhone).
 2. Pick your federal state and your language. Tap Let's go.
 3. Read a study chapter under Learn. Or tap Continue practice.
 4. Set your test date in Settings. The app then sets the repetition speed from this date.
